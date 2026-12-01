@@ -4,7 +4,7 @@
 
 <h1 align="center">OpenHRTT WLoc</h1>
 
-[English](README_EN.md) · [网页体验](https://wloc8.com/) · [Telegram 群](https://t.me/wloc88)
+[English](README_EN.md) · [网页体验](https://wloc8.com/)
 
 OpenHRTT WLoc 是一款用 Swift 编写的开源 iOS 和 macOS 定位工具。可以在地图上选点、锁定位置，并在用完后还原定位。
 
